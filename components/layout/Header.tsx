@@ -35,7 +35,7 @@ export function Header() {
             <div className="container-width flex items-center justify-between">
                 <Link href="/" className="flex items-center gap-2 group">
                     <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg group-hover:scale-105 transition-transform">
-                        W
+                        R
                     </div>
                     <div className="flex flex-col">
                         <span className={cn(
@@ -44,7 +44,7 @@ export function Header() {
                         )}>
                             {SITE_CONFIG.name}
                         </span>
-                        <span className="text-[10px] text-slate-500 font-medium tracking-wider">RACKING SYSTEM</span>
+                        <span className="text-[10px] text-slate-500 font-medium tracking-wider">STORAGE SYSTEMS</span>
                     </div>
                 </Link>
 

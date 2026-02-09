@@ -5,8 +5,8 @@ import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 import { SITE_CONFIG } from '@/lib/constants';
 
 export const metadata: Metadata = {
-    title: 'Contact Us | Well India Racking',
-    description: 'Get in touch with Well India Racking for inquiries about industrial storage racks, mezzanine floors, and display systems.',
+    title: 'Contact Us | R Storage',
+    description: 'Get in touch with R Storage for inquiries about industrial storage racks, mezzanine floors, and display systems.',
 };
 
 export default function ContactPage() {

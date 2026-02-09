@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { AnimatedSection } from '@/components/ui/AnimatedSection';
 
 export const metadata: Metadata = {
-    title: 'Project Gallery | Well India Racking',
-    description: 'View our completed racking installation projects across India.',
+    title: 'Our Services | R Storage',
+    description: 'Installation, maintenance, and custom design services for industrial racking systems.',
 };
 
 export default function GalleryPage() {

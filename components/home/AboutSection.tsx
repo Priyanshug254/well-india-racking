@@ -67,7 +67,7 @@ export function AboutSection() {
                                 Transforming Spaces with Innovative <span className="text-primary">Racking Systems</span>
                             </h2>
                             <p className="text-slate-600 text-lg mb-8 leading-relaxed">
-                                Well India Racking System was incorporated in 2013 with a vision to revolutionize industrial storage. We specialize in manufacturing high-quality heavy-duty racks, mezzanine floors, and display units that maximize your operational efficiency.
+                                R Storage (formerly Well India Racking System) was incorporated in 2013 with a vision to revolutionize industrial storage. We specialize in manufacturing high-quality heavy-duty racks, mezzanine floors, and display units that maximize your operational efficiency.
                             </p>
 
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">

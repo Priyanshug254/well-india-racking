@@ -12,7 +12,7 @@ const SERVICES = [
         icon: <Warehouse className="h-10 w-10 text-primary" />,
         title: "Industrial Warehousing",
         description: "Heavy-duty pallet racking systems designed for high-density storage and easy access.",
-        link: "/products/industrial-storage"
+        link: "/products/industrial-storage-rack"
     },
     {
         icon: <Layers className="h-10 w-10 text-accent" />,
@@ -24,13 +24,13 @@ const SERVICES = [
         icon: <ShoppingCart className="h-10 w-10 text-blue-500" />,
         title: "Retail & Display",
         description: "Aesthetic display racks for supermarkets and retail stores to maximize product visibility.",
-        link: "/products/supermarket-display"
+        link: "/products/display-rack"
     },
     {
         icon: <Box className="h-10 w-10 text-indigo-500" />,
         title: "Slotted Angle Racks",
         description: "Versatile and adjustable shelving solutions for light to medium storage needs.",
-        link: "/products/slotted-angle"
+        link: "/products/slotted-angle-racks"
     },
     {
         icon: <ShieldCheck className="h-10 w-10 text-green-500" />,

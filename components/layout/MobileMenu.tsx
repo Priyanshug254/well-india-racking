@@ -70,7 +70,14 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                         className="fixed inset-y-0 right-0 w-[85%] max-w-sm bg-white shadow-2xl z-50 flex flex-col md:hidden"
                     >
                         <div className="flex items-center justify-between p-5 border-b">
-                            <span className="font-heading font-bold text-xl text-primary">Menu</span>
+                            <div className="flex items-center gap-2">
+                                <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-lg">
+                                    R
+                                </div>
+                                <span className="font-heading font-bold text-xl text-slate-900 dark:text-white">
+                                    R Storage
+                                </span>
+                            </div>
                             <button
                                 onClick={onClose}
                                 className="p-2 rounded-full hover:bg-slate-100 transition-colors"

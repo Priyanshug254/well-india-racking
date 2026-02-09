@@ -4,7 +4,7 @@ import { AnimatedSection } from '@/components/ui/AnimatedSection';
 import { PRODUCTS } from '@/lib/constants';
 
 export const metadata: Metadata = {
-    title: 'Our Products | Well India Racking',
+    title: 'Our Products | R Storage',
     description: 'Explore our range of industrial storage racks, mezzanine floors, and display systems.',
 };
 
@@ -40,16 +40,7 @@ export default function ProductsPage() {
                         ))}
 
                         {/* Adding some more dummy products to fill the grid */}
-                        {[1, 2, 3].map((i) => (
-                            <ProductCard
-                                key={`extra-${i}`}
-                                id={`extra-${i}`}
-                                image="/images/placeholder.jpg"
-                                title={`Heavy Duty Rack Type ${i}`}
-                                description="Specialized heavy duty racking system for industrial applications and massive loads."
-                                href="/products"
-                            />
-                        ))}
+
                     </div>
                 </div>
             </section>

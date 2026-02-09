@@ -19,13 +19,13 @@ export function Footer() {
                         <Link href="/" className="inline-block">
                             <div className="flex items-center gap-2">
                                 <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
-                                    W
+                                    R
                                 </div>
                                 <div className="flex flex-col">
                                     <span className="font-heading font-bold text-lg leading-tight text-white">
                                         {SITE_CONFIG.name}
                                     </span>
-                                    <span className="text-[10px] text-slate-400 font-medium tracking-wider">RACKING SYSTEM</span>
+                                    <span className="text-[10px] text-slate-400 font-medium tracking-wider">STORAGE SYSTEMS</span>
                                 </div>
                             </div>
                         </Link>

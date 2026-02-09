@@ -3,7 +3,7 @@ import { AnimatedSection } from '@/components/ui/AnimatedSection';
 import { ServicesGrid } from '@/components/home/ServicesGrid';
 
 export const metadata: Metadata = {
-    title: 'Our Services | Well India Racking',
+    title: 'Our Services | R Storage',
     description: 'Installation, maintenance, and custom design services for industrial racking systems.',
 };
 
